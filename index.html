@@ -1,0 +1,1256 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Madeira Barbershop | Περιστέρι</title>
+
+<meta name="description" content="Madeira Barbershop στο Περιστέρι. Ανδρικά κουρέματα, περιποίηση γενειάδας και premium barber experience.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+    --black:#080808;
+    --black2:#101010;
+    --card:#141414;
+    --gold:#c9a45c;
+    --gold2:#e2c47b;
+    --white:#f5f3ee;
+    --gray:#9c9c9c;
+    --border:rgba(201,164,92,.22);
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:var(--black);
+    color:var(--white);
+    font-family:"DM Sans",sans-serif;
+    overflow-x:hidden;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+button{
+    font-family:inherit;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:78px;
+    z-index:999;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 6%;
+    background:rgba(8,8,8,.75);
+    backdrop-filter:blur(18px);
+    border-bottom:1px solid rgba(255,255,255,.06);
+}
+
+.logo{
+    font-family:"Playfair Display",serif;
+    font-size:25px;
+    letter-spacing:5px;
+    font-weight:600;
+}
+
+.logo span{
+    color:var(--gold);
+}
+
+.nav-links{
+    display:flex;
+    gap:35px;
+    align-items:center;
+}
+
+.nav-links a{
+    font-size:13px;
+    text-transform:uppercase;
+    letter-spacing:1.5px;
+    color:#d2d2d2;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:var(--gold2);
+}
+
+.nav-book{
+    padding:13px 20px;
+    border:1px solid var(--gold);
+    color:var(--gold2)!important;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+    min-height:100vh;
+    position:relative;
+    display:flex;
+    align-items:center;
+    padding:120px 7% 80px;
+    overflow:hidden;
+    background:
+        radial-gradient(circle at 80% 40%,rgba(201,164,92,.16),transparent 30%),
+        radial-gradient(circle at 20% 80%,rgba(255,255,255,.04),transparent 25%);
+}
+
+.hero:before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:
+        linear-gradient(90deg,
+        rgba(8,8,8,.98) 0%,
+        rgba(8,8,8,.88) 45%,
+        rgba(8,8,8,.45) 100%);
+}
+
+.hero-content{
+    position:relative;
+    max-width:750px;
+    z-index:2;
+}
+
+.small-title{
+    color:var(--gold2);
+    text-transform:uppercase;
+    letter-spacing:5px;
+    font-size:12px;
+    margin-bottom:22px;
+}
+
+.hero h1{
+    font-family:"Playfair Display",serif;
+    font-size:clamp(55px,9vw,115px);
+    line-height:.88;
+    font-weight:600;
+    letter-spacing:-4px;
+}
+
+.hero h1 span{
+    color:var(--gold);
+}
+
+.hero p{
+    margin-top:30px;
+    color:#b5b5b5;
+    max-width:540px;
+    line-height:1.8;
+    font-size:16px;
+}
+
+.hero-buttons{
+    display:flex;
+    gap:14px;
+    margin-top:40px;
+    flex-wrap:wrap;
+}
+
+.btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    padding:16px 27px;
+    min-width:175px;
+    font-size:12px;
+    text-transform:uppercase;
+    letter-spacing:2px;
+    transition:.35s;
+    cursor:pointer;
+}
+
+.btn-gold{
+    background:var(--gold);
+    color:#080808;
+    font-weight:700;
+}
+
+.btn-gold:hover{
+    background:var(--gold2);
+    transform:translateY(-3px);
+    box-shadow:0 15px 35px rgba(201,164,92,.2);
+}
+
+.btn-outline{
+    border:1px solid rgba(255,255,255,.25);
+    color:white;
+}
+
+.btn-outline:hover{
+    border-color:var(--gold);
+    color:var(--gold2);
+    transform:translateY(-3px);
+}
+
+.hero-rating{
+    margin-top:35px;
+    display:flex;
+    align-items:center;
+    gap:15px;
+    font-size:13px;
+    color:#aaa;
+}
+
+.stars{
+    color:var(--gold2);
+    letter-spacing:3px;
+}
+
+.hero-side{
+    position:absolute;
+    right:7%;
+    bottom:55px;
+    z-index:2;
+    text-align:right;
+}
+
+.hero-side .number{
+    font-family:"Playfair Display",serif;
+    font-size:50px;
+    color:var(--gold);
+}
+
+.hero-side small{
+    color:#888;
+    text-transform:uppercase;
+    letter-spacing:3px;
+}
+
+/* ================= SECTIONS ================= */
+
+section{
+    padding:110px 7%;
+}
+
+.section-label{
+    color:var(--gold);
+    text-transform:uppercase;
+    letter-spacing:4px;
+    font-size:11px;
+    margin-bottom:15px;
+}
+
+.section-title{
+    font-family:"Playfair Display",serif;
+    font-size:clamp(40px,5vw,65px);
+    line-height:1;
+}
+
+.section-title span{
+    color:var(--gold);
+}
+
+/* ================= SERVICES ================= */
+
+.services{
+    background:#0c0c0c;
+}
+
+.services-head{
+    display:flex;
+    justify-content:space-between;
+    align-items:end;
+    gap:30px;
+    margin-bottom:55px;
+}
+
+.services-head p{
+    color:#858585;
+    max-width:350px;
+    line-height:1.7;
+}
+
+.services-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:18px;
+}
+
+.service-card{
+    position:relative;
+    padding:40px 30px;
+    min-height:280px;
+    border:1px solid var(--border);
+    background:
+        linear-gradient(145deg,#161616,#0e0e0e);
+    transition:.4s;
+    overflow:hidden;
+}
+
+.service-card:before{
+    content:"";
+    position:absolute;
+    width:100px;
+    height:100px;
+    background:var(--gold);
+    filter:blur(80px);
+    opacity:0;
+    right:-20px;
+    bottom:-20px;
+    transition:.4s;
+}
+
+.service-card:hover{
+    transform:translateY(-8px);
+    border-color:rgba(201,164,92,.6);
+}
+
+.service-card:hover:before{
+    opacity:.18;
+}
+
+.service-number{
+    color:#555;
+    font-size:12px;
+    letter-spacing:2px;
+}
+
+.service-card h3{
+    font-family:"Playfair Display",serif;
+    font-size:27px;
+    margin-top:55px;
+}
+
+.service-card p{
+    color:#858585;
+    margin-top:12px;
+    font-size:14px;
+}
+
+.price{
+    position:absolute;
+    right:25px;
+    bottom:25px;
+    color:var(--gold2);
+    font-family:"Playfair Display",serif;
+    font-size:28px;
+}
+
+/* ================= ABOUT ================= */
+
+.about{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:90px;
+    align-items:center;
+}
+
+.about-visual{
+    min-height:550px;
+    position:relative;
+    background:
+        linear-gradient(145deg,rgba(201,164,92,.13),transparent),
+        #121212;
+    border:1px solid var(--border);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    overflow:hidden;
+}
+
+.about-visual:before{
+    content:"MADEIRA";
+    position:absolute;
+    font-family:"Playfair Display",serif;
+    font-size:100px;
+    letter-spacing:12px;
+    color:rgba(255,255,255,.025);
+    transform:rotate(-90deg);
+}
+
+.scissors{
+    font-size:100px;
+    color:var(--gold);
+    opacity:.8;
+}
+
+.about-text p{
+    color:#999;
+    line-height:1.9;
+    margin-top:30px;
+}
+
+.about-features{
+    margin-top:35px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+
+.feature{
+    border-left:1px solid var(--gold);
+    padding-left:15px;
+}
+
+.feature strong{
+    display:block;
+    font-size:14px;
+}
+
+.feature span{
+    color:#777;
+    font-size:12px;
+}
+
+/* ================= BARBER ================= */
+
+.barber-section{
+    background:#0c0c0c;
+    text-align:center;
+}
+
+.barber-section .section-label{
+    margin-bottom:15px;
+}
+
+.barber-card{
+    max-width:500px;
+    margin:55px auto 0;
+    padding:50px 30px;
+    border:1px solid var(--border);
+    background:#111;
+}
+
+.barber-avatar{
+    width:120px;
+    height:120px;
+    margin:auto;
+    border-radius:50%;
+    border:1px solid var(--gold);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-family:"Playfair Display",serif;
+    font-size:42px;
+    color:var(--gold);
+}
+
+.barber-card h3{
+    font-family:"Playfair Display",serif;
+    font-size:30px;
+    margin-top:25px;
+}
+
+.barber-card p{
+    color:#777;
+    margin-top:8px;
+}
+
+.barber-stars{
+    margin-top:20px;
+    color:var(--gold2);
+}
+
+/* ================= REVIEWS ================= */
+
+.reviews{
+    text-align:center;
+}
+
+.review-main{
+    max-width:850px;
+    margin:55px auto 0;
+}
+
+.review-quote{
+    font-family:"Playfair Display",serif;
+    font-size:clamp(25px,4vw,42px);
+    line-height:1.35;
+}
+
+.review-author{
+    margin-top:25px;
+    color:#777;
+}
+
+.rating-big{
+    margin-top:30px;
+    font-family:"Playfair Display",serif;
+    font-size:65px;
+    color:var(--gold);
+}
+
+.rating-stars{
+    color:var(--gold2);
+    font-size:20px;
+    letter-spacing:5px;
+}
+
+/* ================= INFO ================= */
+
+.info{
+    background:#0c0c0c;
+}
+
+.info-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr 1fr;
+    gap:18px;
+}
+
+.info-card{
+    padding:35px;
+    border:1px solid var(--border);
+}
+
+.info-card h3{
+    font-family:"Playfair Display",serif;
+    font-size:25px;
+    margin-bottom:20px;
+}
+
+.info-card p,
+.info-card li{
+    color:#888;
+    line-height:2;
+    list-style:none;
+}
+
+.info-card a{
+    color:var(--gold2);
+}
+
+/* ================= CTA ================= */
+
+.cta{
+    text-align:center;
+    padding:130px 7%;
+    position:relative;
+    overflow:hidden;
+}
+
+.cta:before{
+    content:"";
+    position:absolute;
+    width:500px;
+    height:500px;
+    left:50%;
+    top:50%;
+    transform:translate(-50%,-50%);
+    background:rgba(201,164,92,.08);
+    filter:blur(100px);
+    border-radius:50%;
+}
+
+.cta-content{
+    position:relative;
+    z-index:2;
+}
+
+.cta h2{
+    font-family:"Playfair Display",serif;
+    font-size:clamp(45px,7vw,85px);
+    line-height:1;
+}
+
+.cta h2 span{
+    color:var(--gold);
+}
+
+.cta p{
+    color:#888;
+    margin:25px auto 35px;
+    max-width:450px;
+    line-height:1.7;
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+    padding:45px 7%;
+    border-top:1px solid rgba(255,255,255,.06);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    color:#666;
+    font-size:12px;
+}
+
+.footer-logo{
+    font-family:"Playfair Display",serif;
+    letter-spacing:4px;
+    color:#aaa;
+}
+
+/* ================= MOBILE BAR ================= */
+
+.mobile-booking{
+    display:none;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:850px){
+
+    .navbar{
+        height:68px;
+        padding:0 5%;
+    }
+
+    .logo{
+        font-size:20px;
+        letter-spacing:4px;
+    }
+
+    .nav-links{
+        display:none;
+    }
+
+    .hero{
+        min-height:100svh;
+        padding:110px 6% 100px;
+    }
+
+    .hero h1{
+        font-size:65px;
+        letter-spacing:-2px;
+    }
+
+    .hero p{
+        font-size:14px;
+    }
+
+    .hero-side{
+        display:none;
+    }
+
+    section{
+        padding:80px 6%;
+    }
+
+    .services-head{
+        display:block;
+    }
+
+    .services-head p{
+        margin-top:20px;
+    }
+
+    .services-grid{
+        grid-template-columns:1fr;
+    }
+
+    .about{
+        grid-template-columns:1fr;
+        gap:45px;
+    }
+
+    .about-visual{
+        min-height:350px;
+    }
+
+    .about-features{
+        grid-template-columns:1fr;
+    }
+
+    .info-grid{
+        grid-template-columns:1fr;
+    }
+
+    footer{
+        padding-bottom:100px;
+        flex-direction:column;
+        gap:12px;
+    }
+
+    .mobile-booking{
+        position:fixed;
+        display:flex;
+        bottom:0;
+        left:0;
+        width:100%;
+        z-index:1000;
+        padding:10px;
+        background:rgba(8,8,8,.95);
+        backdrop-filter:blur(15px);
+        border-top:1px solid var(--border);
+        gap:8px;
+    }
+
+    .mobile-booking a{
+        flex:1;
+        text-align:center;
+        padding:14px 8px;
+        font-size:11px;
+        letter-spacing:1px;
+        text-transform:uppercase;
+    }
+
+    .mobile-call{
+        border:1px solid #444;
+    }
+
+    .mobile-book{
+        background:var(--gold);
+        color:#000;
+        font-weight:700;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<nav class="navbar">
+
+    <a href="#" class="logo">
+        MADE<span>I</span>RA
+    </a>
+
+    <div class="nav-links">
+        <a href="#services">Υπηρεσίες</a>
+        <a href="#about">Madeira</a>
+        <a href="#barber">Barber</a>
+        <a href="#reviews">Κριτικές</a>
+        <a href="#contact">Επικοινωνία</a>
+
+        <a
+        href="https://www.ebarber.gr/el/barbershops/madeira-barbershop"
+        target="_blank"
+        class="nav-book">
+        Κλείσε ραντεβού
+        </a>
+    </div>
+
+</nav>
+
+
+<!-- HERO -->
+
+<header class="hero">
+
+    <div class="hero-content">
+
+        <div class="small-title">
+            Premium Barbershop · Περιστέρι
+        </div>
+
+        <h1>
+            CUT.<br>
+            <span>STYLE.</span><br>
+            ATTITUDE.
+        </h1>
+
+        <p>
+            Το Madeira Barbershop φέρνει το modern barbering
+            στο Περιστέρι. Καθαρό αποτέλεσμα, λεπτομέρεια
+            και στυλ που σου ταιριάζει.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a
+            href="https://www.ebarber.gr/el/barbershops/madeira-barbershop"
+            target="_blank"
+            class="btn btn-gold">
+                Κλείσε ραντεβού
+            </a>
+
+            <a
+            href="tel:+306988292055"
+            class="btn btn-outline">
+                Κάλεσέ μας
+            </a>
+
+        </div>
+
+        <div class="hero-rating">
+
+            <span class="stars">★★★★★</span>
+
+            <span>
+                5.0 · 17 Google Reviews
+            </span>
+
+        </div>
+
+    </div>
+
+    <div class="hero-side">
+
+        <div class="number">01</div>
+
+        <small>
+            Your barber experience
+        </small>
+
+    </div>
+
+</header>
+
+
+<!-- SERVICES -->
+
+<section class="services" id="services">
+
+    <div class="services-head">
+
+        <div>
+
+            <div class="section-label">
+                The Menu
+            </div>
+
+            <h2 class="section-title">
+                Υπηρεσίες<br>
+                <span>Madeira.</span>
+            </h2>
+
+        </div>
+
+        <p>
+            Χωρίς υπερβολές. Μόνο καθαρό αποτέλεσμα,
+            σωστό σχήμα και προσοχή στη λεπτομέρεια.
+        </p>
+
+    </div>
+
+
+    <div class="services-grid">
+
+        <div class="service-card">
+
+            <span class="service-number">
+                01 / HAIRCUT
+            </span>
+
+            <h3>
+                Ανδρικό<br>
+                Κούρεμα
+            </h3>
+
+            <p>
+                Fresh cut με βάση το στυλ σου.
+            </p>
+
+            <div class="price">
+                €14
+            </div>
+
+        </div>
+
+
+        <div class="service-card">
+
+            <span class="service-number">
+                02 / HAIR + BEARD
+            </span>
+
+            <h3>
+                Κούρεμα<br>
+                + Γενειάδα
+            </h3>
+
+            <p>
+                Complete look. Hair & beard.
+            </p>
+
+            <div class="price">
+                €17
+            </div>
+
+        </div>
+
+
+        <div class="service-card">
+
+            <span class="service-number">
+                03 / BEARD
+            </span>
+
+            <h3>
+                Περιποίηση<br>
+                Γενειάδας
+            </h3>
+
+            <p>
+                Καθαρό σχήμα και λεπτομέρεια.
+            </p>
+
+            <div class="price">
+                €5
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+    <div class="about-visual">
+
+        <div class="scissors">
+            ✂
+        </div>
+
+    </div>
+
+
+    <div class="about-text">
+
+        <div class="section-label">
+            About Madeira
+        </div>
+
+        <h2 class="section-title">
+            Δεν είναι απλά<br>
+            ένα <span>κούρεμα.</span>
+        </h2>
+
+        <p>
+            Στο Madeira κάθε cut έχει χαρακτήρα.
+            Η φιλοσοφία είναι απλή: να φύγεις από την
+            καρέκλα και να νιώθεις καλύτερα από όταν μπήκες.
+        </p>
+
+        <p>
+            Από το πρώτο πέρασμα της μηχανής μέχρι την
+            τελευταία λεπτομέρεια, το αποτέλεσμα πρέπει
+            να είναι καθαρό, sharp και δικό σου.
+        </p>
+
+        <div class="about-features">
+
+            <div class="feature">
+                <strong>PRECISION</strong>
+                <span>Λεπτομέρεια σε κάθε cut</span>
+            </div>
+
+            <div class="feature">
+                <strong>STYLE</strong>
+                <span>Look προσαρμοσμένο πάνω σου</span>
+            </div>
+
+            <div class="feature">
+                <strong>QUALITY</strong>
+                <span>Premium barber experience</span>
+            </div>
+
+            <div class="feature">
+                <strong>VIBE</strong>
+                <span>Madeira atmosphere</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- BARBER -->
+
+<section class="barber-section" id="barber">
+
+    <div class="section-label">
+        The Barber
+    </div>
+
+    <h2 class="section-title">
+        Meet the <span>Barber.</span>
+    </h2>
+
+    <div class="barber-card">
+
+        <div class="barber-avatar">
+            Δ
+        </div>
+
+        <h3>
+            Δημήτρης Κ.
+        </h3>
+
+        <p>
+            Barber · Madeira
+        </p>
+
+        <div class="barber-stars">
+            ★★★★★
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- REVIEWS -->
+
+<section class="reviews" id="reviews">
+
+    <div class="section-label">
+        Client Reviews
+    </div>
+
+    <h2 class="section-title">
+        They came.<br>
+        They <span>loved it.</span>
+    </h2>
+
+    <div class="review-main">
+
+        <div class="rating-big">
+            5.0
+        </div>
+
+        <div class="rating-stars">
+            ★★★★★
+        </div>
+
+        <p class="review-quote">
+            “Καλύτερος μπαρμπέρης στην Αθήνα,
+            για να μην πω και στην Ελλάδα.”
+        </p>
+
+        <p class="review-author">
+            — Ανδρέας Π. · Ιούλιος 2026
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- INFO -->
+
+<section class="info" id="contact">
+
+    <div class="info-grid">
+
+        <div class="info-card">
+
+            <h3>
+                Find Us
+            </h3>
+
+            <p>
+                Βασιλέως Αλεξάνδρου 118<br>
+                Περιστέρι 121 34<br>
+                Αθήνα
+            </p>
+
+            <br>
+
+            <a
+            href="https://www.google.com/maps/search/?api=1&query=Madeira+Barbershop+Peristeri"
+            target="_blank">
+                → Άνοιγμα στους Χάρτες
+            </a>
+
+        </div>
+
+
+        <div class="info-card">
+
+            <h3>
+                Opening Hours
+            </h3>
+
+            <ul>
+
+                <li>Δευτέρα — Κλειστά</li>
+                <li>Τρίτη — 12:00–21:00</li>
+                <li>Τετάρτη — 12:00–21:00</li>
+                <li>Πέμπτη — 12:00–21:00</li>
+                <li>Παρασκευή — 10:00–21:00</li>
+                <li>Σάββατο — 10:00–18:00</li>
+                <li>Κυριακή — Κλειστά</li>
+
+            </ul>
+
+        </div>
+
+
+        <div class="info-card">
+
+            <h3>
+                Contact
+            </h3>
+
+            <p>
+                Κλείσε το επόμενο cut σου.
+            </p>
+
+            <br>
+
+            <a href="tel:+306988292055">
+                698 829 2055
+            </a>
+
+            <br><br>
+
+            <a
+            href="https://www.ebarber.gr/el/barbershops/madeira-barbershop"
+            target="_blank">
+                → Online Booking
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CTA -->
+
+<section class="cta">
+
+    <div class="cta-content">
+
+        <div class="section-label">
+            Your next cut
+        </div>
+
+        <h2>
+            Ready for<br>
+            <span>Madeira?</span>
+        </h2>
+
+        <p>
+            Μην το αφήνεις για μετά.
+            Κλείσε το επόμενο appointment σου.
+        </p>
+
+        <a
+        href="https://www.ebarber.gr/el/barbershops/madeira-barbershop"
+        target="_blank"
+        class="btn btn-gold">
+            Κλείσε ραντεβού
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="footer-logo">
+        MADEIRA
+    </div>
+
+    <div>
+        © 2026 Madeira Barbershop
+    </div>
+
+    <div>
+        Περιστέρι · Αθήνα
+    </div>
+
+</footer>
+
+
+<!-- MOBILE BOOKING -->
+
+<div class="mobile-booking">
+
+    <a
+    href="tel:+306988292055"
+    class="mobile-call">
+        ☎ Κλήση
+    </a>
+
+    <a
+    href="https://www.ebarber.gr/el/barbershops/madeira-barbershop"
+    target="_blank"
+    class="mobile-book">
+        Κλείσε Ραντεβού
+    </a>
+
+</div>
+
+
+<script>
+
+/* Reveal animations */
+
+const observer = new IntersectionObserver(
+(entries) => {
+
+    entries.forEach(entry => {
+
+        if(entry.isIntersecting){
+
+            entry.target.style.opacity = "1";
+            entry.target.style.transform = "translateY(0)";
+
+        }
+
+    });
+
+},
+{
+    threshold:.12
+});
+
+
+document.querySelectorAll(
+".service-card,.about-text,.about-visual,.barber-card,.info-card,.review-main"
+).forEach(el => {
+
+    el.style.opacity = "0";
+    el.style.transform = "translateY(25px)";
+    el.style.transition = "opacity .8s ease, transform .8s ease";
+
+    observer.observe(el);
+
+});
+
+
+/* Navbar background */
+
+window.addEventListener("scroll", () => {
+
+    const nav = document.querySelector(".navbar");
+
+    if(window.scrollY > 40){
+
+        nav.style.background = "rgba(8,8,8,.94)";
+
+    }else{
+
+        nav.style.background = "rgba(8,8,8,.75)";
+
+    }
+
+});
+
+</script>
+
+</body>
+</html>
